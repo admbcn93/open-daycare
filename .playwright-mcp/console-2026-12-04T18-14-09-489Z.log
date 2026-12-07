@@ -1,0 +1,1272 @@
+[     373ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[     477ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  271962ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  271983ms] [LOG] [Fast Refresh] done in 25ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  280365ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  280479ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  280491ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  280639ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  280714ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  280826ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  280886ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  280996ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  281071ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  281182ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  281242ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  281354ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  281429ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  281557ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  281602ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  281712ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  281801ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  281900ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  281958ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  282084ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  282145ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  282258ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  282333ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  282435ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  282503ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  282598ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  282674ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  282770ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  282846ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  282960ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  283016ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  283111ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  283202ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  283349ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  283352ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  283488ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  283595ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  283614ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  283707ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  283830ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  283956ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  284081ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  284208ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  284330ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  284440ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  284550ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  284673ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  284798ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  284925ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  285048ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  285173ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  285312ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  285419ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  285437ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  285529ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  285668ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  285775ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  285792ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  285871ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  285983ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  286107ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  286275ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  286351ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  286462ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  286522ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  286634ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  286709ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  286822ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  286881ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  286992ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  287070ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  287181ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  287242ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  287355ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  287429ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  287544ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  287600ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  287713ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  287789ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  287900ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  287959ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  288056ms] [ERROR] ./components/home/Sidebar.tsx:43:9
+Error: Expected corresponding JSX closing tag for <Link>
+  41 |           <div className="mt-[2px] text-[11.5px] text-[#A89A8B]">Sala Soles</div>
+  42 |         </div>
+> 43 |       </a>
+     |         ^
+  44 |
+  45 |       <a
+  46 |         href="/crear-publicacion"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Sidebar.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  288146ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  288291ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  288357ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  288538ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  288542ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  302771ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  302800ms] [LOG] [Fast Refresh] done in 14ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  309724ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  309815ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  309910ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  309970ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  310066ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  310156ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  310174ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  310267ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  310380ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  310503ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  310627ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  310751ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  310874ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  310984ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  311107ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  311219ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  311342ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  311466ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  311604ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  311715ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  311843ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  311960ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  312098ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  312203ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  312316ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  312344ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  312441ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  312580ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  312686ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  312799ms] [ERROR] ./components/home/Composer.tsx:16:7
+Error: Expected corresponding JSX closing tag for <Link>
+  14 |         <IconPhoto className="h-[19px] w-[19px]" />
+  15 |       </span>
+> 16 |     </a>
+     |       ^
+  17 |   );
+  18 | }
+  19 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/home/Composer.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[  312828ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  313048ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  313171ms] [LOG] [Fast Refresh] done in 210ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  318547ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  318557ms] [LOG] [Fast Refresh] done in 33ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  325913ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  325920ms] [LOG] [Fast Refresh] done in 15ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  332767ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  332775ms] [LOG] [Fast Refresh] done in 2ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715

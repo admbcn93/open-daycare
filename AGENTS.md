@@ -39,3 +39,9 @@ Before the final response, run one reporting pass. If candidates remain, run `np
 ## MCPs
 
 Playground screenshots y cualquier cosa relacionada a Playwright tienen que estar en la carpeta .playwright-mcp 
+
+context7 Usaremos este MCP para traer la documentación actualizada del framework. 
+
+## Spec Driven Development -Skills
+ /spec, usaremos estabilidad para crear las especificaciones. 
+ /spec-impl usaremos esta skill para hacer las implementaciones. 
