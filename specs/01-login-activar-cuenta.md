@@ -1,6 +1,6 @@
 # SPEC 01 — Pantallas de login y activar-cuenta
 
-> **Status:** Approved
+> **Status:** Implemented
 > **Depends on:** None
 > **Date:** 2026-12-15
 > **Objective:** Implementar las pantallas de login y activar-cuenta (references/pantallas/login.dc.html y references/pantallas/activar-cuenta.dc.html) en la app Next.js como rutas /login y /activar-cuenta.
